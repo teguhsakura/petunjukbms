@@ -191,16 +191,25 @@
         <div class="step-card">
             <div class="step-number">1</div>
             <div class="step-title"><i class="fas fa-plug"></i> Pemasangan Alat Monitoring</div>
-            <p>Pasang sesuai gambar dibawah
-Untuk ZTE, pasang ke satu baterai dulu untuk diseting alamat baterai jika baterai model sama ada banyak
-</p>
+            <p>Untuk Alat Monitoring Huawei, Pasang sesuai gambar dibawah ini.</p>
             <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
                 <li>Untuk <b>Alat Monitoring</b> di tancapkan pada <b>Port RJ45 RS485</b> yang <b>COM IN</b>.</li>
+                <li>Lalu pasang <b>Built Out Resistor</b> di <b>COM OUT</b> pada Baterai terakhir.</li>
                 <br>
                 <img src="https://github.com/teguhsakura/petunjukbms/blob/main/Wiring%20Alat%20Monitoring%20Baterai%20Huawei%20Shoto%20versi%20Putih.png?raw=true" 
-         alt="Wiring untuk Huawei" 
-         style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                  alt="Wiring untuk Huawei" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+           </ul>
                 <br><br>
+            <p>Untuk <b>Alat Monitoring khusus ZTE</b>, tidak perlu  memasang <b>Built Out Resistor</b>.</p>
+            <p>Untuk <b>Alat Monitoring khusus ZTE</b>, jika <b>Model</b> nya <b>Sama</b>, misal <b>ZXESM R311</b> ada lebih dari satu, maka harus seting <b>Alamat dulu (langkah ke 5)</b>, supaya bisa diseting harus di pasang ke satu baterai dulu.</p>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>Untuk <b>Alat Monitoring</b> di tancapkan pada <b>Port RJ45 RS485</b> yang <b>COM IN</b>.</li>
+                <li>Di Baterai Terakhir itu Tanpa <b>Built Out Resistor</b>.</li>
+                <br>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20BMS%20Monitoring%20-%2005.jpeg?raw=true" 
+                  alt="Wiring untuk Huawei" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
            </ul>
         </div>
 
@@ -255,6 +264,49 @@ Untuk ZTE, pasang ke satu baterai dulu untuk diseting alamat baterai jika batera
                 <li>(4) ini <b>Nama Klien</b> yang dipakai buat masuk ke <b>Web Dashboard MQTT</b> dan itu bisa dirubah, sebaiknya biarkan saja.</li>
                 <li>(5) ini adalah link ke <b>Web Dashboard MQTT</b>, bisa klik <font color='blue'><b>link</b></font> itu agar masuk ke <b>Web Dashboard MQTT</b>.</li>
                 <li>(6) ini informasi <font color='blue'><b>Nama Klien</b></font>, nanti dipakai buat masuk ke <b>Web Dashboard MQTT</b>.</li>
+            </ul>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-title"><i class="fas fa-cog"></i> Rubah Alamat Baterai ZTE</div>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>(1) Klik Card Baterai yang mau di ganti.</li>
+                <li>(2) Lalu klik <font color='blue'><b>Parameter Setting</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Ganti%20Alamat.png?raw=true" 
+                  alt="Rubah Alamat" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                  <br>
+                <li>(1) Lalu Klik <font color='blue'><b>Enable writing</b></font>.</li>
+                <li>(2) Lalu <font color='blue'><b>Masukkan Nomer</b></font> yang mau di rubah, jika mau ganti Baterai ke 2, isi dengan 2.</li>
+                <li>(3) Lalu Klik <font color='blue'><b>Change address</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Ganti%20Alamat%201.png?raw=true" 
+                  alt="Rubah Alamat 2" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <br>
+                <li>Lalu Klik <font color='blue'><b>OK</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Ganti%20Alamat%202.png?raw=true" 
+                  alt="Rubah Alamat 2" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            </ul>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">6</div>
+            <div class="step-title"><i class="fas fa-cog"></i> Rubah Slot Baterai ZTE</div>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>(1) Lalu klik <font color='blue'><b>Settings</b></font>.</li>
+                <li>(2) pada Slot yang mau di isi, klik <font color='blue'><b>Enable</b></font>.</li>
+                <li>(3) pada Slot yang mau di isi, klik Alamat (Adress) lalu masukkan <font color='blue'><b>Nomer Baterai</b></font>.</li>
+                <li>(4) pada Slot yang mau di isi, lalu pilih Model Baterainya, misal <font color='blue'><b>R311</b></font> untuk ZXESM R311.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Ganti%20Alamat%203.png?raw=true" 
+                  alt="Rubah Slot" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                  <br>
+                <li>Lalu Klik <font color='blue'><b>Save</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Ganti%20Alamat%204.png?raw=true" 
+                  alt="Simpan SLot" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
             </ul>
         </div>
 
