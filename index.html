@@ -1,2 +1,284 @@
-Pasang sesuai gambar dibawah
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Petunjuk Pemakaian Alat - Teguh Sakura</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Petunjuk penggunaan Alat Monitoring MPPT atau Inverter Hybrid">
+    <meta name="author" content="Teguh Sakura">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23F9D71C' d='M18 18H6V6h12v12zm0-14H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zM9 16c-.55 0-1-.45-1-1v-2c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1zm0-4c-.55 0-1-.45-1-1V9c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1zm6 4c-.55 0-1-.45-1-1v-2c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1zm0-4c-.55 0-1-.45-1-1V9c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1z'/%3E%3C/svg%3E">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 15px;
+            color: #2c3e50;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+        
+        /* Header */
+        .header {
+            background: linear-gradient(to right, #2c3e50, #4a6491);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 5px solid #3498db;
+        }
+        
+        .header h1 {
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        /* Content Area */
+        .content {
+            padding: 25px;
+        }
+
+        .step-card {
+            background: #f8f9fa;
+            border-left: 5px solid #3498db;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .step-number {
+            background: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .step-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .step-title i {
+            color: #3498db;
+        }
+
+        /* Video Section */
+        .video-container {
+            margin-top: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #000;
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        /* Links & Buttons */
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        .btn-download:hover {
+            background: #219150;
+        }
+
+        .btn-download.alt {
+            background: #2980b9;
+        }
+        .btn-video {
+            background: #6c757d;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-video:hover { background: #5a6268; }
+        .video-wrapper {
+            display: none; /* Sembunyikan secara default */
+            margin-top: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #000;
+        }
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 25px;
+            background: #f1f3f5;
+            border-top: 1px solid #dee2e6;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        
+        .footer-links a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 { font-size: 1.4rem; }
+            .content { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1><i class="fas fa-book"></i> Panduan Penggunaan Alat</h1>
+    </div>
+
+    <div class="content">
+        
+        <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-title"><i class="fas fa-plug"></i> Pemasangan Alat Monitoring</div>
+            <p>Pasang sesuai gambar dibawah
 Untuk ZTE, pasang ke satu baterai dulu untuk diseting alamat baterai jika baterai model sama ada banyak
+</p>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>Untuk <b>Alat Monitoring</b> di tancapkan pada <b>Port RJ45 RS485</b> yang <b>COM IN</b>.</li>
+                <br>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/Wiring%20Alat%20Monitoring%20Baterai%20Huawei%20Shoto%20versi%20Putih.png?raw=true" 
+         alt="Wiring untuk Huawei" 
+         style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <br><br>
+           </ul>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-title"><i class="fas fa-wifi"></i> Koneksi WiFi Awal</div>
+            <p>Buka pengaturan <b>WiFi</b> di HP Anda, cari <b>SSID WiFi</b> bernama <font color='blue'><b>Teguh Sakura BMS</b></font> dan lalu hubungkan ke ssid itu (tanpa password).</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-title"><i class="fas fa-cog"></i> Lihat Web Dashboard & Konfigurasi WiFi</div>
+            <p>Buka web browser dan akses IP alat di <font color='green'>http://192.168.4.1/</font> </p>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>Lalu akan keluar halaman seperti ini.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Klik%20WiFi.png?raw=true" 
+                  alt="Seting WiFi" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <br>
+                <li>Setelah itu, Klik <font color='blue'><b>WiFi</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Klik%20WiFi%20Zoom.png?raw=true" 
+                  alt="Seting WiFi Zoom" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <br>
+                <li>Lalu Klik <font color='blue'><b>Scan</b></font> untuk memindai wifi yang ada di tempat anda.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Klik%20Scan%20untuk%20Scan%20WiFi.png?raw=true" 
+                  alt="Scan WiFi" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <li>Tunggu proses pindai, pilih <b>Nama WiFi</b> yang ada di tempat Anda.</li>
+                <li>(1) Lalu pilih <b>Nama WiFi</b> yang ada di tempat Anda.</li>
+                <li>(2) Masukkan  <b>Password WiFi</b>  nya dan klik <font color='blue'><b>Simpan</b></font>.</li>
+                <li>(3) klik <font color='blue'><b>Save & connect now</b></font>.</li>
+                <li>Saat keluar tulisan Connected to "<b>Nama WiFi</b> yang tadi dipilih", <b>IP 192.168.1.xx</b>. , itu harap dicatat <b>Alamat IP</b> nya.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Klik%20pada%20WiFi%20yang%20di%20Scan.png?raw=true" 
+                  alt="Hasil Scan WiFi" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <li>Setelah itu buka <b>Web Browser</b>, lalu dengan klik lama pada kolom URL agar keluar menu <font color='blue'><b>Paste</b></font>, lalu <font color='blue'><b>Paste</b></font> agar <b>Alamat IP</b> di masukkan ke <b>Kolom URL</b> lalu <b>Enter</b>, untuk membuka Halaman <font color='blue'><b>Web Dashboard</b></font>.</li>
+            </ul>
+        </div>
+
+
+        <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-title"><i class="fas fa-cog"></i> Konfigurasi MQTT</div>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>(1) Setelah itu, Klik <font color='blue'><b>MQTT</b></font>.</li>
+                <li>(2) Lalu Klik <font color='blue'><b>Enable MQTT</b></font>.</li>
+                <li>(2) Lalu Klik <font color='blue'><b>Save & reconnect</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Seting%20MQTT.png?raw=true" 
+                  alt="Seting MQTT" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <li>(4) ini <b>Nama Klien</b> yang dipakai buat masuk ke <b>Web Dashboard MQTT</b> dan itu bisa dirubah, sebaiknya biarkan saja.</li>
+                <li>(5) ini adalah link ke <b>Web Dashboard MQTT</b>, bisa klik <font color='blue'><b>link</b></font> itu agar masuk ke <b>Web Dashboard MQTT</b>.</li>
+                <li>(6) ini informasi <font color='blue'><b>Nama Klien</b></font>, nanti dipakai buat masuk ke <b>Web Dashboard MQTT</b>.</li>
+            </ul>
+        </div>
+
+    </div>
+    <div class="footer">
+        <p><b>© 2026 Teguh Sakura</b></p>
+        <div class="footer-links">
+            <a href="mailto:teguh.sakura@yahoo.com">✉️ Email</a>
+            <a href="https://shopee.co.id/teguhfarm" target="_blank">🛒 Shopee</a>
+        </div>
+    </div>
+</div>
+<script>
+function toggleVideo(id) {
+    var x = document.getElementById(id);
+    if (x.style.display === "none" || x.style.display === "") {
+        x.style.display = "block";
+    } else {
+        x.style.display = "none";
+        // Berhenti memutar video saat disembunyikan
+        var video = x.getElementsByTagName('video')[0];
+        if (video) video.pause();
+    }
+}
+</script>
+</body>
+</html>
