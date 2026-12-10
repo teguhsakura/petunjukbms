@@ -56,6 +56,16 @@
             padding: 25px;
         }
 
+        .warning-card {
+            background: #f8f9fa;
+            border-left: 5px solid #db3434;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
         .step-card {
             background: #f8f9fa;
             border-left: 5px solid #3498db;
@@ -94,6 +104,39 @@
 
         .step-title i {
             color: #3498db;
+        }
+
+        .alert {
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .alert-warning {
+            background: #fef3c7;
+            border-left-color: var(--accent);
+            color: #92400e;
+        }
+
+        .alert-success {
+            background: #d1fae5;
+            border-left-color: var(--success);
+            color: #065f46;
+        }
+
+        .alert-danger {
+            background: #fee2e2;
+            border-left-color: var(--danger);
+            color: #7f1d1d;
+        }
+
+        .alert-icon {
+            font-size: 1.5em;
+            flex-shrink: 0;
         }
 
         /* Video Section */
@@ -269,6 +312,36 @@
 
         <div class="step-card">
             <div class="step-number">5</div>
+            <div class="step-title"><i class="fas fa-cog"></i> Mencari Alamat (Address) Baterai ZTE</div>
+            <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
+                <li>Klik <font color='blue'><b>Settings</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Klik%20Settings.png?raw=true" 
+                  alt="Masuk Menu Setting" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                  <br>
+                <li>(1) pada <font color='blue'><b>Address</b></font> di isi nomer alamat yang mau di Scan.</li>
+                <li>(2) pada kolom <font color='blue'><b>to</b></font> itu bisa di isi Rentang Alamat yang mau di Scan, kalau cuma 1 maka dikosongkan saja.</li>
+                <li>(3) pada <font color='blue'><b>Model</b></font> bisa di pilih All agar scan semua Model, atau agar cepat pilih Model tertentu saja, misal <font color='blue'><b>R311</b></font>.</li>
+                <li>(4) lalu klik <font color='blue'><b>Start scan</b></font> untuk mencari Alamat Baterai nya.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Scan%20Alamat%20v2.png?raw=true" 
+                  alt="Urutan Scan" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                  <br>
+                <li>Ini contoh saat di klik <font color='blue'><b>Model</b></font></li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Scan%20Alamat%20Pilih%20Model%20v2.png?raw=true" 
+                  alt="Pilihan Model Baterai" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <br>
+                <li>Lalu ini contoh hasil <font color='blue'><b>Scan</b></font>.</li>
+                <img src="https://github.com/teguhsakura/petunjukbms/blob/main/ZTE%20-%20Scan%20Alamat%20Ditemukan%20Model.png?raw=true" 
+                  alt="Baterai ditemukan" 
+                  style="width: 100%; max-width: 600px; border-radius: 10px; border: 2px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            </ul>
+        </div>
+
+
+        <div class="step-card">
+            <div class="step-number">6</div>
             <div class="step-title"><i class="fas fa-cog"></i> Rubah Alamat Baterai ZTE</div>
             <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
                 <li>(1) Klik Card Baterai yang mau di ganti.</li>
@@ -292,7 +365,7 @@
         </div>
 
         <div class="step-card">
-            <div class="step-number">6</div>
+            <div class="step-number">7</div>
             <div class="step-title"><i class="fas fa-cog"></i> Rubah Slot Baterai ZTE</div>
             <ul style="margin-left: 20px; margin-top: 10px; font-size: 0.95rem;">
                 <li>(1) Lalu klik <font color='blue'><b>Settings</b></font>.</li>
@@ -311,6 +384,27 @@
         </div>
 
     </div>
+
+
+    <div class="content">
+        <div class="warning-card">
+            <h2>CATATAN PENTING</h2>
+            <strong>Untuk mengurangi resiko kerusakan Modul RS485 pada Alat Monitoring:</strong>
+            <div class="alert alert-warning">
+
+               <div class="alert-icon">⚠️</div>
+                   <ul style="margin-left: 20px; margin-top: 10px;">
+                       <li>Hindari mencabut/mecolok kabel RJ45 (RS485) di saat Alat Monitoring sedang di nyalakan</li>
+                       <li>Jika perlu melakukan perubahan perkabelan RS485, harap dimatikan Alat Monitoringnya terlebih dahulu</li>
+                       <li>Transient voltage dari perubahan koneksi port RJ45 (RS485) dapat merusak chip max485 (untuk komunikasi RS485)</li>
+                   </ul>
+               </div>
+                
+         </div>
+
+    </div>
+
+
     <div class="footer">
         <p><b>© 2026 Teguh Sakura</b></p>
         <div class="footer-links">
